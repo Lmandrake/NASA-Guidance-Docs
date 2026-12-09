@@ -42,6 +42,7 @@ everything here is plain markdown plus the one index-rebuild script, run by hand
 | `skills/nasa-guidance-docs/references/force.md` | What each document type binds and how to check status in each register |
 | `skills/nasa-guidance-docs/references/offices.md` | The offices behind the documents and how they hand off |
 | `skills/nasa-guidance-docs/references/ai_crosswalk.md` | How the documents reach an AI-enabled flight system |
+| `skills/nasa-guidance-docs/references/style_voice.md` | Style guide for writing a clause that reads like a NPD, NPR, NASA-STD or NASA-HDBK |
 | `skills/nasa-guidance-docs/references/documents/` | One page per NASA document (about 80) |
 | `skills/nasa-guidance-docs/references/external/` | Outside frameworks and papers (about 48) |
 | `skills/nasa-guidance-docs/references/INDEX.md` | Generated list of every page with its owner |

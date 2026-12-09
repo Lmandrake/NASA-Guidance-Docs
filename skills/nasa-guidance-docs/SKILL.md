@@ -19,6 +19,7 @@ source and check the clause at its location.
 | One NASA document: owner, force, status, where to get it, what it obliges, where it stops, AI touchpoints | `references/documents/<DOC>.md` — full list in `references/INDEX.md` |
 | Which office owns what; how OCE, OSMA, OCIO, CDO, the Chief AI Officer, IV&V and the Technical Authorities interact | `references/offices.md` |
 | How the documents reach an AI-enabled flight system, rung by rung, and where evidence methods stop transferring | `references/ai_crosswalk.md` |
+| How to write a clause in NASA's voice: shall/should by document type, tags, actor, Notes and Rationale, a checklist and worked rewrites | `references/style_voice.md` |
 | An outside framework (EASA, FAA, NIST, DoD, ASTM, RTCA, ISO, OWASP, CISA, OMB/EO) | `references/external/<NAME>.md` — **never** citable as NASA coverage |
 
 **Headline pages, full treatment:** `NPR_7150.2D` · `NASA-HDBK-2203` (SWEHB) · `NASA-STD-8739.8B` ·
